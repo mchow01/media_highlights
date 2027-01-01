@@ -4,6 +4,7 @@ Daily media highlights digests (ICS-style clipping reports), newest first.
 
 | Date | Digest |
 | --- | --- |
+| 2027-01-01 | [MEDIA_HIGHLIGHTS_2027-01-01.md](./2027/MEDIA_HIGHLIGHTS_2027-01-01.md) |
 | 2026-12-31 | [MEDIA_HIGHLIGHTS_2026-12-31.md](./2026/MEDIA_HIGHLIGHTS_2026-12-31.md) |
 | 2026-12-30 | [MEDIA_HIGHLIGHTS_2026-12-30.md](./2026/MEDIA_HIGHLIGHTS_2026-12-30.md) |
 | 2026-12-29 | [MEDIA_HIGHLIGHTS_2026-12-29.md](./2026/MEDIA_HIGHLIGHTS_2026-12-29.md) |
